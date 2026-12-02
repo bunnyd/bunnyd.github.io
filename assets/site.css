@@ -564,11 +564,15 @@ a.vcard:hover .v-play { transform: scale(1.1); }
 
 /* contact form (block «Форма зв’язку») */
 .cf-lead { margin: -6px 0 22px; color: var(--muted); }
-.cf { display: grid; gap: 16px; max-width: 760px; padding: 26px; border: 2px solid var(--ink); background: var(--card); box-shadow: var(--hard); }
+/* the whole width of the column with the same 2px frame as the map / embeds above it, so the edges line up */
+.cf { display: grid; gap: 16px; padding: 26px; border: 2px solid var(--ink); background: var(--card); }
 .cf-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
 .cf-f { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
 .cf-f input, .cf-f select, .cf-f textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--line); border-bottom: 2px solid var(--ink); border-radius: 0; background: var(--paper); color: var(--ink); font: 500 1rem/1.4 var(--sans); }
 .cf-f textarea { resize: vertical; min-height: 140px; }
+/* the list draws like the fields next to it: the browser's own padding and frame are dropped, the arrow is ours */
+.cf-f select { appearance: none; -webkit-appearance: none; padding-right: 42px; cursor: pointer; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%230e1a38' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; background-size: 12px 8px; }
+[data-contrast="high"] .cf-f select { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23ffffff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
 .cf-f input:focus-visible, .cf-f select:focus-visible, .cf-f textarea:focus-visible { outline: 3px solid var(--yellow); outline-offset: 1px; }
 .cf-f [aria-invalid="true"] { border-color: #c0392b; box-shadow: inset 4px 0 0 #c0392b; }
 .cf-req { color: #b42318; font-style: normal; }
