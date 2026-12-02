@@ -170,9 +170,14 @@
   <url><loc>https://bpc.od.ua/novyny/page/69/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/page/70/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/page/71/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/page/72/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/page/73/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/page/74/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/page/75/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/stem/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/stem/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/stem/page/3/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/stem/page/4/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/vystavky/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/vystavky/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/konkursy/</loc></url>
@@ -202,6 +207,7 @@
   <url><loc>https://bpc.od.ua/novyny/tag/patriotychne/page/6/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/patriotychne/page/7/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/patriotychne/page/8/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/patriotychne/page/9/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/bezpeka/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/bezpeka/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/bezpeka/page/3/</loc></url>
@@ -212,8 +218,10 @@
   <url><loc>https://bpc.od.ua/novyny/tag/sport/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/sport/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/sport/page/3/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/sport/page/4/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/zvariuvannia/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/zvariuvannia/page/2/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/zvariuvannia/page/3/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/kulinariia/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/kulinariia/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/kulinariia/page/3/</loc></url>
@@ -238,12 +246,14 @@
   <url><loc>https://bpc.od.ua/novyny/tag/metodychna/page/10/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/metodychna/page/11/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/metodychna/page/12/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/metodychna/page/13/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/tsyfrova/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/tsyfrova/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/tsyfrova/page/3/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/tsyfrova/page/4/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/ekolohiia/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/ekolohiia/page/2/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/ekolohiia/page/3/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/psykholohiia/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/psykholohiia/page/2/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/psykholohiia/page/3/</loc></url>
@@ -253,6 +263,11 @@
   <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/4/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/5/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/6/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/7/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/8/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/9/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/10/</loc></url>
+  <url><loc>https://bpc.od.ua/novyny/tag/vykhovna/page/11/</loc></url>
   <url><loc>https://bpc.od.ua/novyny/811/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://bpc.od.ua/novyny/812/</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://bpc.od.ua/novyny/809/</loc><lastmod>2026-10-13</lastmod></url>
@@ -1097,4 +1112,57 @@
   <url><loc>https://bpc.od.ua/novyny/den-hidnosti-i-svobody/</loc><lastmod>2017-11-21</lastmod></url>
   <url><loc>https://bpc.od.ua/novyny/zakhid-pam-iati-bilia-halerei-heroiv/</loc><lastmod>2017-11-10</lastmod></url>
   <url><loc>https://bpc.od.ua/novyny/mizhnarodnyi-den-myru/</loc><lastmod>2017-09-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/fizioloho-hihiienichni-osnovy-pobudovy-likuvalnykh-diiet-anh/</loc><lastmod>2025-03-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/zakhyst-ukrainy/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/mizhnarodnyi-den-chysla/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/rosiisko-ukrainska-viina-ta-novi-monety-symvoly-nezlamnosti/</loc><lastmod>2025-03-22</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/koroleva-ukrainskoi-poezii/</loc><lastmod>2025-03-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/suchasne-ustatkuvannia-pidpryiemstv-kharchuvannia/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/intehrovanyi-urok-do-tyzhnia-hroshei-2025/</loc><lastmod>2025-03-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/kulinarno-matematychnyi-stem-proiekt-formula-smaku/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/shtuchni-ta-syntetychni-tkanyny-perevahy-ta-nedoliky/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/henii-tenditnoi-nezlamnosti/</loc><lastmod>2025-02-25</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/literaturno-muzychnyi-kvest-lyne-pisnia-kobzaria/</loc><lastmod>2025-03-09</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/tekhnolohiia-zvariuvannia-v-zakhysnykh-hazakh/</loc><lastmod>2025-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/urok-do-dnia-bezpechnoho-internetu/</loc><lastmod>2025-02-11</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/urok-z-platizhnoi-bezpeky-istoriia-shakhraistva-z-hroshyma-v/</loc><lastmod>2025-02-08</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/vebinarnyi-urok-tryhonometriia-v-nashomu-zhytti/</loc><lastmod>2025-01-31</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/urok-pravyla-platizhnoi-bezpeky-vydy-shakhraistva/</loc><lastmod>2025-02-03</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/urok-z-materialoznavstva-zalizovuhletsevi-splavy-vuhletseva/</loc><lastmod>2025-01-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/politychna-karta-svitu-intehrovanyi-urok-z-interaktyvnymy-vp/</loc><lastmod>2024-12-06</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/vseukrainskyi-den-prava/</loc><lastmod>2024-12-10</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/vidkrytyi-urok-povchannia-do-dnia-pam-iati-zhertv-holodomoru/</loc><lastmod>2024-11-22</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/vidkrytyi-urok-ekskurs-do-dnia-hidnosti-ta-svobody-ukraina-s/</loc><lastmod>2024-11-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/intehrovanyi-maister-klas-alhinatna-sferyfikatsiia-iak-metod/</loc><lastmod>2024-11-04</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/tyzhden-zaoshchadzhen-2024/</loc><lastmod>2024-10-28</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-dnia-avtomobilista-ta-dorozhnyka/</loc><lastmod>2024-10-25</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/den-ukrainskoi-pysemnosti-ta-movy/</loc><lastmod>2024-11-09</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/vsesvitnii-den-khliba/</loc><lastmod>2024-10-16</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/chystota-movlennia-i-borotba-proty-zabrudnennia-ridnoi-movy/</loc><lastmod>2024-09-29</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-vsesvitnoho-dnia-prybyrannia-urok-khimii/</loc><lastmod>2024-09-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-vsesvitnoho-dnia-prybyrannia-urok-ekolohii/</loc><lastmod>2024-09-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/ekolohichno-mystetska-aktsiia-zrobymo-ukrainu-chystoiu-razom/</loc><lastmod>2024-09-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-dnia-ukrainskoho-borshchu/</loc><lastmod>2024-09-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-vsesvitnoho-dnia-prybyrannia-urok-biolohii-ta-ekolohii/</loc><lastmod>2024-09-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/zmahannia-z-nastilnoho-tenisu/</loc><lastmod>2024-09-13</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/stem-tyzhden-2024/</loc><lastmod>2024-04-17</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/steam-proiekt-symfoniia-mystetstvo-vohniu-ta-metalu/</loc><lastmod>2024-04-24</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/stem-proiekt-zvariuvannia-u-zhyvykh-systemakh/</loc><lastmod>2024-04-19</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/mlyntsi-na-kharchovomu-3d-prynteri-koly-matematyka-zustricha/</loc><lastmod>2024-04-19</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/stem-proiekt-zvariuvannia-inozemnymy-movamy/</loc><lastmod>2024-04-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/podorozh-u-svit-form-i-ob-iemiv/</loc><lastmod>2024-04-24</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/rozvytok-promyslovoi-shveinoi-tekhniky-vid-pershykh-mashyn-s/</loc><lastmod>2024-04-23</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/krashchyi-znavets-tekhnolohii-zvariuvannia/</loc><lastmod>2024-03-17</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/shevchenkivski-dni/</loc><lastmod>2024-03-07</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/iak-pakhne-vesna-peremohoiu-a-shche-slovom-pravdyvym-liny-ko/</loc><lastmod>2024-03-19</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/mizhnarodnyi-den-chysla-2/</loc><lastmod>2024-03-14</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/storinkamy-velykoho-kobzaria/</loc><lastmod>2024-03-06</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/do-mizhnarodnoho-dnia-ridnoi-movy/</loc><lastmod>2024-02-21</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/zakhystit-svoi-hroshi-ubezpechte-svoie-maibutnie/</loc><lastmod>2024-03-13</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/efektyvne-spilkuvannia-z-odnolitkamy-bulinh-kiberbulinh/</loc><lastmod>2024-03-01</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/biolohichne-znachennia-metalichnykh-elementiv-dlia-zhyvykh-o/</loc><lastmod>2024-03-13</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/tekhnolohiia-i-obladnannia-ruchnoho-duhovoho-zvariuvannia-ne/</loc><lastmod>2024-03-01</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/pro-pidsumky-i-pivrichchia-2016-2017-navchalnoho-roku/</loc><lastmod>2017-01-20</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/kraina-hidnosti/</loc><lastmod>2016-12-09</lastmod></url>
+  <url><loc>https://bpc.od.ua/novyny/antykoruptsiinyi-urok/</loc><lastmod>2016-12-09</lastmod></url>
 </urlset>

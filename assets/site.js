@@ -396,6 +396,16 @@
     });
   }
 
+  // ---- «Компактно» galleries: the rest of the photos on request (the lightbox goes through all of them anyway) ----
+  document.addEventListener('click', (e) => {
+    const more = e.target.closest('.gal-more');
+    if (!more) return;
+    const gal = more.closest('.b-gallery');
+    gal.classList.add('open');
+    $('figure.more img', gal)?.focus?.();
+    more.remove();
+  });
+
   // ---- lightbox for content images ----
   if (editing) return;
   let box, group = [], idx = 0, imageReturnFocus = null;

@@ -267,6 +267,12 @@ a.card-banner:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 va
 .b-gallery.single figure:hover img { transform: none; }
 .image-unavailable { display: grid; place-items: center; min-height: 100px; padding: 20px; border: 1px dashed var(--line); border-radius: 4px; background: var(--tint); color: var(--muted); font-size: 1rem; text-align: center; }
 .b-gallery > .image-unavailable { flex: 1 0 100%; }
+/* «Компактно»: smaller rows; past the first 8 the photos wait behind «Показати всі N фото» (site.js) */
+.b-gallery.compact figure { flex-basis: calc(var(--ar, 1.5) * 130px); }
+.b-gallery figure.more { display: none; }
+.b-gallery.open figure.more { display: block; }
+.gal-more { flex: 1 0 100%; margin-top: 4px; padding: 11px 18px; border: 1px dashed var(--ink); border-radius: var(--r); background: var(--card); color: var(--ink); font: 700 .95rem var(--sans); cursor: pointer; }
+.gal-more:hover, .gal-more:focus-visible { background: var(--yellow); color: var(--yellow-ink); border-style: solid; }
 
 /* ============ footer ============ */
 .foot { background: var(--navy); color: #b9c5e6; margin-top: 0; }
